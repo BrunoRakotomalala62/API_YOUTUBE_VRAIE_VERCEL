@@ -36,8 +36,8 @@ app.get('/recherche', async (req, res) => {
 
     const videos = response.data.items.map(item => ({
       title: item.snippet.title,
-      url: `https://www.youtube.com/watch?v=${item.videoId.videoId}`,
-      videoId: item.videoId.videoId
+      url: `https://www.youtube.com/watch?v=${item.id.videoId}`,
+      videoId: item.id.videoId
     }));
 
     const result = {
