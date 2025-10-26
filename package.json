@@ -1,0 +1,19 @@
+
+{
+  "name": "youtube-search-api",
+  "version": "1.0.0",
+  "description": "API de recherche YouTube",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "keywords": ["youtube", "api", "search"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1"
+  }
+}
